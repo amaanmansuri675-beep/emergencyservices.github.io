@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India Emergency Services</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#000428,#004e92);
+    color:white;
+    text-align:center;
+}
+
+/* 3D Welcome */
+
+.welcome{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+.welcome h1{
+    font-size:55px;
+    transform: perspective(600px) rotateX(20deg);
+    animation: float 3s infinite alternate;
+}
+
+@keyframes float{
+    from{transform: perspective(600px) rotateX(20deg) translateY(0);}
+    to{transform: perspective(600px) rotateX(20deg) translateY(-20px);}
+}
+
+.btn{
+    padding:15px 30px;
+    background:#ff3b3b;
+    border:none;
+    border-radius:30px;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+/* Video */
+
+.video{
+    padding:50px;
+}
+
+video{
+    width:90%;
+    max-width:600px;
+    border-radius:20px;
+}
+
+/* Cards */
+
+.services{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    padding:30px;
+}
+
+.card{
+    width:280px;
+    margin:20px;
+    padding:25px;
+    border-radius:20px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    transition:0.5s;
+    transform: perspective(600px) rotateY(0deg);
+}
+
+.card:hover{
+    transform: perspective(600px) rotateY(15deg) scale(1.05);
+}
+
+.card h2{
+    color:#ffd700;
+}
+
+.number{
+    font-size:26px;
+    font-weight:bold;
+    margin:10px 0;
+    color:#00ffff;
+}
+
+.call{
+    background:#00c853;
+    border:none;
+    padding:10px 20px;
+    border-radius:20px;
+    color:white;
+    cursor:pointer;
+}
+
+footer{
+    padding:20px;
+    background:#00000050;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Welcome -->
+<section class="welcome">
+    <h1>🇮🇳 India Emergency Help</h1>
+    <p>Stay Safe • Stay Alert</p>
+    <button class="btn" onclick="go()">View Services</button>
+</section>
+
+<!-- Video -->
+<section class="video">
+    <h2>Emergency Awareness Video</h2>
+    <video controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+</section>
+
+<!-- Services -->
+<section id="services" class="services">
+
+<div class="card">
+    <h2>🚑 Ambulance</h2>
+    <div class="number">108</div>
+    <a href="tel:108"><button class="call">Call Now</button></a>
+</div>
+
+<div class="card">
+    <h2>🚓 Police</h2>
+    <div class="number">100</div>
+    <a href="tel:100"><button class="call">Call Now</button></a>
+</div>
+
+<div class="card">
+    <h2>🔥 Fire Brigade</h2>
+    <div class="number">101</div>
+    <a href="tel:101"><button class="call">Call Now</button></a>
+</div>
+
+<div class="card">
+    <h2>🆘 National Emergency</h2>
+    <div class="number">112</div>
+    <a href="tel:112"><button class="call">Call Now</button></a>
+</div>
+
+<div class="card">
+    <h2>👩 Women Helpline</h2>
+    <div class="number">1091</div>
+    <a href="tel:1091"><button class="call">Call Now</button></a>
+</div>
+
+<div class="card">
+    <h2>👶 Child Helpline</h2>
+    <div class="number">1098</div>
+    <a href="tel:1098"><button class="call">Call Now</button></a>
+</div>
+
+</section>
+
+<footer>
+    © 2026 India Emergency Services Website
+</footer>
+
+<script>
+function go(){
+    document.getElementById("services").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
